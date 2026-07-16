@@ -1,0 +1,9 @@
+.gitignore
+.netlify/
+db/
+drizzle.config.ts
+netlify/database/
+netlify/functions/
+node_modules/
+package.json
+package-lock.json
